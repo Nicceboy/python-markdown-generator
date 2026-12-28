@@ -428,7 +428,7 @@ class MarkdownGenerator:
         See: https://docs.gitlab.com/ee/user/markdown.html#links
 
         :param text: Visible text
-        :param text: URL of the wanted destination
+        :param url: URL of the wanted destination
         :param title: Title for URL. Tooltip on hover
         :return: formated markdown reprenstation text
         :rtype: string
